@@ -1,7 +1,7 @@
 ------------------------------------------------------------------------------------
 - 👋 Hi, I’m @Bertu19
 - 👀 I’m interested in Volleyball🏐, Basketball🏀, Computer Games🎮 etc.
-- 🌱 I’m currently learning Computer Information Systems and Technology👨‍💻 3rd year.
+- 🌱 I’m currently learning Computer Information Systems and Technology👨‍💻 4th year.
 -------------------------------------------------------------------------------------
 
 <!---
